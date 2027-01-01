@@ -718,5 +718,7 @@
 {"ts": "2026-12-29T14:02:16+00:00", "feed": "google_us", "n": 70, "ai": 1, "covid": 0, "climate": 0}
 {"ts": "2026-12-30T14:06:47+00:00", "feed": "google_top", "n": 38, "ai": 2, "covid": 1, "climate": 0, "n_llm": 38, "ai_llm": 2, "covid_llm": 1, "climate_llm": 0}
 {"ts": "2026-12-30T14:06:47+00:00", "feed": "google_us", "n": 70, "ai": 0, "covid": 0, "climate": 0}
-{"ts": "2026-12-31T14:04:06+00:00", "feed": "google_top", "n": 37, "ai": 0, "covid": 0, "climate": 0}
+{"ts": "2026-12-31T14:04:06+00:00", "feed": "google_top", "n": 37, "ai": 0, "covid": 0, "climate": 0, "n_llm": 37, "ai_llm": 0, "covid_llm": 0, "climate_llm": 0}
 {"ts": "2026-12-31T14:04:06+00:00", "feed": "google_us", "n": 70, "ai": 1, "covid": 0, "climate": 0}
+{"ts": "2027-01-01T14:04:29+00:00", "feed": "google_top", "n": 38, "ai": 3, "covid": 0, "climate": 0}
+{"ts": "2027-01-01T14:04:29+00:00", "feed": "google_us", "n": 50, "ai": 0, "covid": 0, "climate": 0}
